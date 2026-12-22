@@ -1,6 +1,6 @@
 [
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 900,
     "limite_sud_m": 900,
     "enneigement": [
@@ -23,11 +23,6 @@
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
       {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 0
-      },
-      {
         "date": "2026-12-19",
         "min_cm": 0,
         "max_cm": 0
@@ -44,17 +39,22 @@
       },
       {
         "date": "2026-12-22",
-        "min_cm": 3,
-        "max_cm": 5
+        "min_cm": 2,
+        "max_cm": 6
       },
       {
         "date": "2026-12-23",
-        "min_cm": 5,
-        "max_cm": 10
+        "min_cm": 1,
+        "max_cm": 5
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : \nPour la saison, l’enneigement est légèrement excédentaire à toutes altitudes.\nOn peut chausser les skis au-dessus de 1300 m. Vers 900/1300 m, les quantités de neige sont encore un peu faibles pour skier. \n\nQualité de la neige ce mardi : \n* Vers 1300/1600 m : 15/30 cm de neige récente humide. \n* Au-dessus de 1600 m, 30/50 cm de neige récente assez légère sur un fond dur. Près des crêtes, la neige est ventée.\nAu fil de la journée, il tombe 5/10 cm de neige fraiche et  la neige de surface est de plus en plus ventée. ",
-    "risque_altitude_m": 1700,
+    "qualite_texte": "Enneigement : \nPour la saison, l’enneigement est légèrement excédentaire à toutes altitudes.\nOn peut chausser les skis au-dessus de 1300 m. Vers 900/1300 m, les quantités de neige sont encore un peu faibles pour skier, les cailloux sont proches.\nZones pelées proches des crêtes.  \n\nQualité de la neige ce mercredi : \n* Vers 1300/1600 m : 15/30 cm de neige récente humide. \n* Au-dessus de 1600 m, 30/50 cm de neige récente assez légère sur un fond dur. Près des crêtes, la neige est ventée.",
+    "risque_altitude_m": 2000,
     "risque_bas": 2,
     "risque_haut": 3,
     "pentes_dangereuses": {
@@ -62,9 +62,9 @@
       "NE": true,
       "E": true,
       "SE": true,
-      "S": false,
-      "SW": false,
-      "W": false,
+      "S": true,
+      "SW": true,
+      "W": true,
       "NW": true
     },
     "id": 1,
@@ -73,7 +73,7 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 900,
     "limite_sud_m": 900,
     "enneigement": [
@@ -96,11 +96,6 @@
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
       {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 0
-      },
-      {
         "date": "2026-12-19",
         "min_cm": 0,
         "max_cm": 0
@@ -117,17 +112,22 @@
       },
       {
         "date": "2026-12-22",
-        "min_cm": 3,
-        "max_cm": 5
+        "min_cm": 4,
+        "max_cm": 10
       },
       {
         "date": "2026-12-23",
-        "min_cm": 7,
-        "max_cm": 10
+        "min_cm": 1,
+        "max_cm": 5
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : \nPour la saison, l’enneigement est légèrement excédentaire à toutes altitudes.\nOn peut chausser les skis au-dessus de 1300 m. Vers 900/1300 m, les quantités de neige sont encore un peu faibles pour skier. \n\nQualité de la neige ce mardi : \n* Vers 1300/1600 m : 15/30 cm de neige récente humide. \n* Au-dessus de 1600 m, 30/50 cm de neige récente assez légère sur un fond dur. Près des crêtes, la neige est ventée.\nAu fil de la journée, il tombe 7/10 cm de neige fraiche et  la neige de surface est de plus en plus ventée. ",
-    "risque_altitude_m": 1700,
+    "qualite_texte": "Enneigement : \nPour la saison, l’enneigement est légèrement excédentaire à toutes altitudes.\nOn peut chausser les skis au-dessus de 1300 m. Vers 900/1300 m, les quantités de neige sont encore un peu faibles pour skier, les cailloux sont proches.\nZones pelées proches des crêtes.  \n\nQualité de la neige ce mercredi : \n* Vers 1300/1600 m : 15/30 cm de neige récente humide. \n* Au-dessus de 1600 m, 30/50 cm de neige récente assez légère sur un fond dur. Près des crêtes, la neige est ventée.",
+    "risque_altitude_m": 1800,
     "risque_bas": 2,
     "risque_haut": 3,
     "pentes_dangereuses": {
@@ -135,9 +135,9 @@
       "NE": true,
       "E": true,
       "SE": true,
-      "S": false,
-      "SW": false,
-      "W": false,
+      "S": true,
+      "SW": true,
+      "W": true,
       "NW": true
     },
     "id": 2,
@@ -146,7 +146,7 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 900,
     "limite_sud_m": 900,
     "enneigement": [
@@ -169,11 +169,6 @@
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
       {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 0
-      },
-      {
         "date": "2026-12-19",
         "min_cm": 0,
         "max_cm": 0
@@ -190,17 +185,22 @@
       },
       {
         "date": "2026-12-22",
-        "min_cm": 2,
-        "max_cm": 4
+        "min_cm": 1,
+        "max_cm": 3
       },
       {
         "date": "2026-12-23",
-        "min_cm": 3,
-        "max_cm": 7
+        "min_cm": 0,
+        "max_cm": 3
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : \nPour la saison, l’enneigement est légèrement excédentaire à toutes altitudes.\nOn peut chausser les skis au-dessus de 1300 m. Vers 900/1300 m, les quantités de neige sont encore un peu faibles pour skier. \n\nQualité de la neige ce mardi : \n* Vers 1300/1600 m : 15/30 cm de neige récente humide. \n* Au-dessus de 1600 m, 30/50 cm de neige récente assez légère sur un fond dur. Près des crêtes, la neige est ventée.\nAu fil de la journée, il tombe 3/7 cm de neige fraiche et  la neige de surface est de plus en plus ventée. ",
-    "risque_altitude_m": 1800,
+    "qualite_texte": "Enneigement : \nPour la saison, l’enneigement est légèrement excédentaire à toutes altitudes.\nOn peut chausser les skis au-dessus de 1300 m. Vers 900/1300 m, les quantités de neige sont encore un peu faibles pour skier, les cailloux sont proches.\nZones pelées proches des crêtes.  \n\nQualité de la neige ce mercredi : \n* Vers 1300/1600 m : 15/30 cm de neige récente humide. \n* Au-dessus de 1600 m, 30/50 cm de neige récente assez légère sur un fond dur. Près des crêtes, la neige est ventée.",
+    "risque_altitude_m": 2200,
     "risque_bas": 2,
     "risque_haut": 3,
     "pentes_dangereuses": {
@@ -208,9 +208,9 @@
       "NE": true,
       "E": true,
       "SE": true,
-      "S": false,
-      "SW": false,
-      "W": false,
+      "S": true,
+      "SW": true,
+      "W": true,
       "NW": true
     },
     "id": 3,
@@ -219,7 +219,7 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 900,
     "limite_sud_m": 900,
     "enneigement": [
@@ -242,11 +242,6 @@
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
       {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 0
-      },
-      {
         "date": "2026-12-19",
         "min_cm": 0,
         "max_cm": 0
@@ -263,17 +258,22 @@
       },
       {
         "date": "2026-12-22",
-        "min_cm": 3,
-        "max_cm": 7
+        "min_cm": 5,
+        "max_cm": 10
       },
       {
         "date": "2026-12-23",
-        "min_cm": 7,
-        "max_cm": 10
+        "min_cm": 1,
+        "max_cm": 5
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : \nPour la saison, l’enneigement est légèrement excédentaire à toutes altitudes.\nOn peut chausser les skis au-dessus de 1300 m. Vers 900/1300 m, les quantités de neige sont encore un peu faibles pour skier. \n\nQualité de la neige ce mardi : \n* Vers 1300/1600 m : 15/30 cm de neige récente humide. \n* Au-dessus de 1600 m, 30/50 cm de neige récente assez légère sur un fond dur. Près des crêtes, la neige est ventée.\nAu fil de la journée, il tombe 7/15 cm de neige fraiche et  la neige de surface est de plus en plus ventée. ",
-    "risque_altitude_m": 1700,
+    "qualite_texte": "Enneigement : \nPour la saison, l’enneigement est légèrement excédentaire à toutes altitudes.\nOn peut chausser les skis au-dessus de 1300 m. Vers 900/1300 m, les quantités de neige sont encore un peu faibles pour skier, les cailloux sont proches.\nZones pelées proches des crêtes.  \n\nQualité de la neige ce mercredi : \n* Vers 1300/1600 m : 15/30 cm de neige récente humide. \n* Au-dessus de 1600 m, 30/50 cm de neige récente assez légère sur un fond dur. Près des crêtes, la neige est ventée.",
+    "risque_altitude_m": 1800,
     "risque_bas": 2,
     "risque_haut": 3,
     "pentes_dangereuses": {
@@ -281,9 +281,9 @@
       "NE": true,
       "E": true,
       "SE": true,
-      "S": false,
-      "SW": false,
-      "W": false,
+      "S": true,
+      "SW": true,
+      "W": true,
       "NW": true
     },
     "id": 4,
@@ -292,19 +292,19 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-21",
-    "limite_nord_m": 800,
-    "limite_sud_m": 800,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 900,
+    "limite_sud_m": 1000,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 90,
-        "S_cm": 50
+        "N_cm": 85,
+        "S_cm": 45
       },
       {
         "alti": 2000,
-        "N_cm": 165,
-        "S_cm": 135
+        "N_cm": 160,
+        "S_cm": 130
       },
       {
         "alti": 2500,
@@ -314,11 +314,6 @@
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 0
-      },
       {
         "date": "2026-12-19",
         "min_cm": 1,
@@ -336,26 +331,31 @@
       },
       {
         "date": "2026-12-22",
-        "min_cm": 7,
-        "max_cm": 15
+        "min_cm": 2,
+        "max_cm": 5
       },
       {
         "date": "2026-12-23",
+        "min_cm": 1,
+        "max_cm": 2
+      },
+      {
+        "date": "2026-12-24",
         "min_cm": 0,
         "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : excédentaire et excellent pour la saison, sauf aux plus basses altitude.\n\nLimites skiables : en Nord dès 1200 m au cœur du massif, plutôt 1300/1400 m en terrain herbeux du coté Sud du massif (côté Tarentaise). En Sud, 1500 m pour avoir une sous couche, malgré la présence de neige fraiche bien plus bas (trop peu pour skier).\n \nQualité de la neige : Saupoudrage de neige fraiche humide dès 800/900 m. Au-dessus de 1400 m, poudreuse froide et légère (que le vent transporte facilement), profonde à l'abri du vent, et plus dense dans les secteurs ventés.",
-    "risque_altitude_m": 1800,
+    "qualite_texte": "Enneigement : excédentaire et excellent pour la saison, sauf aux plus basses altitude.\n\nLimites skiables : en Nord dès 1200 m au cœur du massif, plutôt 1300/1400 m en terrain herbeux du coté Sud du massif (côté Tarentaise). En Sud, 1500 m pour avoir une sous couche, malgré la présence de neige fraiche bien plus bas (trop peu pour skier).\n \nQualité de la neige : Saupoudrage crouté dès 800/1000 m. Au-dessus de 1500 m (plus haut en Sud), poudreuse froide et légère que le vent transporte de plus en plus facilement en altitude au fil de la journée. Elle est profonde à l'abri du vent, et plus dense voire cartonnée dans les secteurs ventés.",
+    "risque_altitude_m": 2000,
     "risque_bas": 2,
-    "risque_haut": 3,
+    "risque_haut": 2,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
       "E": true,
-      "SE": false,
-      "S": false,
-      "SW": false,
+      "SE": true,
+      "S": true,
+      "SW": true,
       "W": true,
       "NW": true
     },
@@ -365,33 +365,28 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-21",
-    "limite_nord_m": 800,
-    "limite_sud_m": 800,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 1000,
+    "limite_sud_m": 1100,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 50,
-        "S_cm": 40
+        "N_cm": 45,
+        "S_cm": 35
       },
       {
         "alti": 2000,
-        "N_cm": 130,
-        "S_cm": 110
+        "N_cm": 125,
+        "S_cm": 105
       },
       {
         "alti": 2500,
-        "N_cm": 140,
-        "S_cm": 110
+        "N_cm": 135,
+        "S_cm": 105
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 2
-      },
       {
         "date": "2026-12-19",
         "min_cm": 1,
@@ -410,25 +405,30 @@
       {
         "date": "2026-12-22",
         "min_cm": 0,
-        "max_cm": 5
+        "max_cm": 3
       },
       {
         "date": "2026-12-23",
-        "min_cm": 1,
+        "min_cm": 0,
         "max_cm": 1
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : globalement bon pour la saison en dehors de la basse altitude qui reste peu enneigée.\n\nLimites skiables : dès 1400 m pour trouver un enneigement faible mais continu. 1800 m pour trouver une épaisseur conséquente . \n \nQualité de la neige : Saupoudrage de neige fraiche humide dès 900/1000 m. Au-dessus de 1400 m, poudreuse froide et légère (que le vent transporte facilement), profonde à l'abri du vent, et plus dense dans les secteurs ventés.",
-    "risque_altitude_m": 1900,
+    "qualite_texte": "Enneigement : globalement bon pour la saison en dehors de la basse altitude qui reste peu enneigée.\n\nLimites skiables : dès 1400 m pour trouver un enneigement faible mais continu. 1600 m pour trouver une épaisseur conséquente . \n \nQualité de la neige : Saupoudrage crouté dès 1000/1200 m. Au-dessus de 1500 m (plus haut en Sud), poudreuse froide et légère que le vent transporte de plus en plus facilement en altitude au fil de la journée. Elle est profonde à l'abri du vent, et plus dense voire cartonnée dans les secteurs ventés.",
+    "risque_altitude_m": 2200,
     "risque_bas": 2,
-    "risque_haut": 3,
+    "risque_haut": 2,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
       "E": true,
-      "SE": false,
-      "S": false,
-      "SW": false,
+      "SE": true,
+      "S": true,
+      "SW": true,
       "W": true,
       "NW": true
     },
@@ -438,33 +438,28 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-21",
-    "limite_nord_m": 1200,
-    "limite_sud_m": 1200,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 800,
+    "limite_sud_m": 1000,
     "enneigement": [
       {
         "alti": 1000,
-        "N_cm": 0,
-        "S_cm": 0
+        "N_cm": 10,
+        "S_cm": 5
       },
       {
         "alti": 1500,
-        "N_cm": 15,
-        "S_cm": 10
+        "N_cm": 35,
+        "S_cm": 25
       },
       {
         "alti": 2000,
-        "N_cm": 80,
-        "S_cm": 40
+        "N_cm": 100,
+        "S_cm": 60
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 0
-      },
       {
         "date": "2026-12-19",
         "min_cm": 0,
@@ -482,19 +477,24 @@
       },
       {
         "date": "2026-12-22",
-        "min_cm": 5,
-        "max_cm": 10
+        "min_cm": 10,
+        "max_cm": 20
       },
       {
         "date": "2026-12-23",
-        "min_cm": 15,
-        "max_cm": 25
+        "min_cm": 10,
+        "max_cm": 20
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 1
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement :  L'enneigement s'améliore à basses altitudes notamment en prairies/pistes forestières (guère de sous-couche plus bas que 1500m, et sous les sapins). Couvert plus irrégulier à l'abord des sommets entre congères et zones plus dégarnies...\nLimites skiables : Vers 1000/1300m (neige présente plus bas en Ouest Chartreuse )\n\nQualité de la neige :  Fraîche poudreuse dès 1200/1400m, épaisse dans les combes.\nPuis plus ventée l'après-midi vers les crêtes et sommets...",
-    "risque_altitude_m": 1700,
+    "qualite_texte": "Qualification de l'enneigement :  L'enneigement s'améliore à basses altitudes notamment en prairies/pistes forestières (mais guère de sous-couche plus bas que 1300m et sous les sapins). Couvert plus irrégulier à l'abord des sommets entre congères et zones plus dégarnies...\nLimites skiables : Vers 1100/1300m (neige présente plus bas en Ouest Chartreuse )\n\nQualité de la neige :  Fraîche poudreuse dès 1300/1500m, épaisse dans les combes. Légère humidification si éclaircie.\nPuis plus ventée l'après-midi vers les crêtes et sommets...",
+    "risque_altitude_m": null,
     "risque_bas": 2,
-    "risque_haut": 3,
+    "risque_haut": null,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -511,38 +511,28 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-20",
-    "limite_nord_m": 1300,
-    "limite_sud_m": 1300,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 1000,
+    "limite_sud_m": 1100,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 20,
-        "S_cm": 20
+        "N_cm": 40,
+        "S_cm": 35
       },
       {
         "alti": 2000,
-        "N_cm": 110,
-        "S_cm": 50
+        "N_cm": 140,
+        "S_cm": 80
       },
       {
         "alti": 2500,
-        "N_cm": 170,
-        "S_cm": 120
+        "N_cm": 200,
+        "S_cm": 140
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-17",
-        "min_cm": 0,
-        "max_cm": 0
-      },
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 0
-      },
       {
         "date": "2026-12-19",
         "min_cm": 1,
@@ -556,25 +546,35 @@
       {
         "date": "2026-12-21",
         "min_cm": 10,
-        "max_cm": 15
+        "max_cm": 20
       },
       {
         "date": "2026-12-22",
         "min_cm": 10,
         "max_cm": 15
+      },
+      {
+        "date": "2026-12-23",
+        "min_cm": 8,
+        "max_cm": 15
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement :  Enneigement qui s'améliore nettement ces derniers jours et les prochains, d'abord au-dessus de 1400/1500m puis à plus basses altitudes en début de semaine prochaine.\nLimites skiables : Vers 1300/1500m, en tous versants.\n\nQualité de la neige :  Couche de neige fraiche conséquente lundi matin, souvent ventée rendant le manteau variable, parfois durci par les fortes rafales et parfois une épaisse couche de neige fraiche, potentiellement 20/40cm lundi matin.",
-    "risque_altitude_m": 2000,
+    "qualite_texte": "Qualification de l'enneigement :  L'enneigement s'améliore à basses altitudes notamment en prairies/pistes forestières (mais guère de sous-couche plus bas que 1300/1500m et sous les sapins). Couvert plus irrégulier à l'abord des hautes crêtes entre congères/corniches parfois et zones plus dégarnies...\nLimites skiables : Vers 1200/1500m.\n\nQualité de la neige :  Fraîche poudreuse dès 1400/1700m, assez légère et épaisse dans les combes/couloirs. Si éclaircies légère humidification à basse altitude. En altitude, neige un peu travaillée le matin, puis davantage soufflée l'après-midi...",
+    "risque_altitude_m": null,
     "risque_bas": 2,
-    "risque_haut": 3,
+    "risque_haut": null,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
       "E": true,
-      "SE": false,
-      "S": false,
-      "SW": false,
+      "SE": true,
+      "S": true,
+      "SW": true,
       "W": true,
       "NW": true
     },
@@ -584,33 +584,28 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-21",
-    "limite_nord_m": 900,
-    "limite_sud_m": 900,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 1000,
+    "limite_sud_m": 1000,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 55,
-        "S_cm": 30
+        "N_cm": 50,
+        "S_cm": 25
       },
       {
         "alti": 2000,
-        "N_cm": 90,
-        "S_cm": 75
+        "N_cm": 85,
+        "S_cm": 70
       },
       {
         "alti": 2500,
-        "N_cm": 135,
-        "S_cm": 95
+        "N_cm": 130,
+        "S_cm": 90
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 2
-      },
       {
         "date": "2026-12-19",
         "min_cm": 1,
@@ -628,26 +623,31 @@
       },
       {
         "date": "2026-12-22",
-        "min_cm": 7,
-        "max_cm": 15
+        "min_cm": 1,
+        "max_cm": 5
       },
       {
         "date": "2026-12-23",
         "min_cm": 0,
+        "max_cm": 2
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
         "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : globalement bon pour la saison en dehors de la basse altitude qui reste peu enneigée.\n\nLimites skiables : dès 1400m pour trouver un enneigement faible mais continu.1700 m pour trouver une épaisseur conséquente. \n \nQualité de la neige : Saupoudrage de neige fraiche humide dès 800/900 m. Au-dessus de 1400 m, poudreuse froide et légère (que le vent transporte facilement), profonde à l'abri du vent, et plus dense dans les secteurs ventés.",
-    "risque_altitude_m": 1800,
+    "qualite_texte": "Enneigement : globalement bon pour la saison en dehors de la basse altitude qui reste peu enneigée.\n\nLimites skiables : dès 1400m pour trouver un enneigement faible mais continu.1700 m pour trouver une épaisseur conséquente. \n \nQualité de la neige : Saupoudrage crouté dès 1200 m. Au-dessus de 1600 m (plus haut en Sud), poudreuse froide et légère que le vent transporte de plus en plus facilement en altitude au fil de la journée. Elle est profonde à l'abri du vent, et plus dense voire cartonnée dans les secteurs ventés.",
+    "risque_altitude_m": 2000,
     "risque_bas": 2,
-    "risque_haut": 3,
+    "risque_haut": 2,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
       "E": true,
-      "SE": false,
-      "S": false,
-      "SW": false,
+      "SE": true,
+      "S": true,
+      "SW": true,
       "W": true,
       "NW": true
     },
@@ -657,33 +657,28 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-21",
-    "limite_nord_m": 900,
-    "limite_sud_m": 900,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 1000,
+    "limite_sud_m": 1100,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 55,
-        "S_cm": 35
+        "N_cm": 50,
+        "S_cm": 30
       },
       {
         "alti": 2000,
-        "N_cm": 120,
-        "S_cm": 100
+        "N_cm": 115,
+        "S_cm": 95
       },
       {
         "alti": 2500,
-        "N_cm": 145,
-        "S_cm": 115
+        "N_cm": 140,
+        "S_cm": 110
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 1
-      },
       {
         "date": "2026-12-19",
         "min_cm": 1,
@@ -701,26 +696,31 @@
       },
       {
         "date": "2026-12-22",
-        "min_cm": 7,
-        "max_cm": 10
+        "min_cm": 1,
+        "max_cm": 3
       },
       {
         "date": "2026-12-23",
         "min_cm": 0,
+        "max_cm": 2
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
         "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : globalement bon pour la saison en dehors de la basse altitude qui reste peu enneigée.\n\nLimites skiables : dès 1400 m pour trouver un enneigement faible mais continu.1800 m pour trouver une épaisseur conséquente. \n \nQualité de la neige : Saupoudrage de neige fraiche humide dès 800/900 m. Au-dessus de 1400 m, poudreuse froide et légère (que le vent transporte facilement), profonde à l'abri du vent, et plus dense dans les secteurs ventés.",
-    "risque_altitude_m": 1800,
+    "qualite_texte": "Enneigement : globalement bon pour la saison en dehors de la basse altitude qui reste peu enneigée.\n\nLimites skiables : dès 1400 m pour trouver un enneigement faible mais continu.1800 m pour trouver une épaisseur conséquente. \n \nQualité de la neige : Saupoudrage crouté dès 1000/1200 m. Au-dessus de 1500 m (plus haut en Sud), poudreuse froide et légère que le vent transporte de plus en plus facilement en altitude au fil de la journée. Elle est profonde à l'abri du vent, et plus dense voire cartonnée dans les secteurs ventés.",
+    "risque_altitude_m": 2000,
     "risque_bas": 2,
-    "risque_haut": 3,
+    "risque_haut": 2,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
       "E": true,
-      "SE": false,
-      "S": false,
-      "SW": false,
+      "SE": true,
+      "S": true,
+      "SW": true,
       "W": true,
       "NW": true
     },
@@ -730,33 +730,28 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 1000,
-    "limite_sud_m": 1000,
+    "limite_sud_m": 1100,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 23,
-        "S_cm": 8
+        "N_cm": 20,
+        "S_cm": 5
       },
       {
         "alti": 2000,
-        "N_cm": 65,
-        "S_cm": 45
+        "N_cm": 60,
+        "S_cm": 40
       },
       {
         "alti": 2500,
-        "N_cm": 105,
-        "S_cm": 75
+        "N_cm": 100,
+        "S_cm": 70
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 1,
-        "max_cm": 5
-      },
       {
         "date": "2026-12-19",
         "min_cm": 1,
@@ -780,20 +775,25 @@
       {
         "date": "2026-12-23",
         "min_cm": 0,
+        "max_cm": 1
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
         "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : globalement correct pour la saison à toutes altitudes.\n\nLimites skiables : dès 1400 m pour trouver un enneigement faible mais continu. 1700 m pour trouver une épaisseur conséquente . \n \nQualité de la neige : Neige poudreuse légère plus ou moins densifiée voire cartonnée par le vent selon l'altitude et le versant. ",
-    "risque_altitude_m": 1900,
+    "qualite_texte": "Enneigement : globalement correct pour la saison à toutes altitudes.\n\nLimites skiables : dès 1400 m pour trouver un enneigement faible mais continu. 1700 m pour trouver une épaisseur conséquente . \n \nQualité de la neige : Neige poudreuse légère plus ou moins densifiée voire cartonnée par le vent selon l'altitude et le versant. \nQualité de la neige : Saupoudrage crouté dès 1000/1200 m. Au-dessus de 1500 m (plus haut en Sud), poudreuse froide et légère que le vent transporte de plus en plus facilement en altitude au fil de la journée. Elle est plus dense voire cartonnée dans les secteurs ventés.",
+    "risque_altitude_m": 2200,
     "risque_bas": 2,
     "risque_haut": 3,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
       "E": true,
-      "SE": false,
-      "S": false,
-      "SW": false,
+      "SE": true,
+      "S": true,
+      "SW": true,
       "W": true,
       "NW": true
     },
@@ -803,38 +803,28 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-20",
-    "limite_nord_m": 1300,
-    "limite_sud_m": 1300,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 1000,
+    "limite_sud_m": 1100,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 20,
-        "S_cm": 20
+        "N_cm": 35,
+        "S_cm": 25
       },
       {
         "alti": 2000,
-        "N_cm": 100,
+        "N_cm": 125,
         "S_cm": 70
       },
       {
         "alti": 2500,
-        "N_cm": 160,
-        "S_cm": 120
+        "N_cm": 185,
+        "S_cm": 145
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-17",
-        "min_cm": 0,
-        "max_cm": 0
-      },
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 1
-      },
       {
         "date": "2026-12-19",
         "min_cm": 2,
@@ -847,26 +837,36 @@
       },
       {
         "date": "2026-12-21",
-        "min_cm": 5,
-        "max_cm": 10
+        "min_cm": 15,
+        "max_cm": 25
       },
       {
         "date": "2026-12-22",
+        "min_cm": 15,
+        "max_cm": 25
+      },
+      {
+        "date": "2026-12-23",
         "min_cm": 5,
-        "max_cm": 10
+        "max_cm": 8
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement :  Enneigement qui s'améliore nettement ces derniers jours et les prochains, d'abord au-dessus de 1400/1500m puis à plus basses altitudes en début de semaine prochaine.\nLimites skiables : Vers 1300/1500m, en tous versants.\n\nQualité de la neige :  Couche de neige fraiche conséquente lundi matin, souvent ventée rendant le manteau variable, parfois durci par les fortes rafales et parfois une épaisse couche de neige fraiche, potentiellement 20/40cm lundi matin.",
-    "risque_altitude_m": 2000,
+    "qualite_texte": "Qualification de l'enneigement :  L'enneigement s'améliore en moyenne montagne notamment en prairies. (mais guère de sous-couche plus bas que 1400/1700m et sous les sapins). Couvert plus irrégulier à l'abord des hautes crêtes entre congères/corniches parfois et zones plus dégarnies... Moins de neige vers Emparis.\nLimites skiables : Vers 1300/1600m.\n\nQualité de la neige :  Fraîche poudreuse,  assez légère  dans les combes/couloirs. Si éclaircies légère humidification à basse altitude. En altitude, neige un peu travaillée le matin, puis davantage soufflée l'après-midi...",
+    "risque_altitude_m": null,
     "risque_bas": 2,
-    "risque_haut": 3,
+    "risque_haut": null,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
       "E": true,
-      "SE": false,
-      "S": false,
-      "SW": false,
+      "SE": true,
+      "S": true,
+      "SW": true,
       "W": true,
       "NW": true
     },
@@ -876,7 +876,7 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 1200,
     "limite_sud_m": 1200,
     "enneigement": [
@@ -887,22 +887,17 @@
       },
       {
         "alti": 2000,
-        "N_cm": 75,
-        "S_cm": 50
+        "N_cm": 70,
+        "S_cm": 45
       },
       {
         "alti": 2500,
-        "N_cm": 110,
-        "S_cm": 80
+        "N_cm": 105,
+        "S_cm": 75
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 5,
-        "max_cm": 10
-      },
       {
         "date": "2026-12-19",
         "min_cm": 1,
@@ -925,14 +920,19 @@
       },
       {
         "date": "2026-12-23",
-        "min_cm": 1,
-        "max_cm": 5
+        "min_cm": 0,
+        "max_cm": 0
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement : correct. \nDonnées observées : vers 2500 m, 92 cm de neige totale dans le vallon du Chardonnet, et 77 cm à la Nivôse du Galibier.\n\nLimite de l'enneigement skiable :  on peut chausser vers 1300/1400 m, mais il faut monter vers 1600/1700 m pour pouvoir skier en ubacs, et vers 2100 m en adrets. \n\nÉtat de la neige de surface : neige fraiche en quantité, en ubacs reposant sur un fond dur ou des zones en vieille poudreuse enfouie, en adrets sur de la neige croûtée.",
-    "risque_altitude_m": null,
-    "risque_bas": 3,
-    "risque_haut": null,
+    "qualite_texte": "Qualification de l'enneigement : correct. \nDonnées observées : vers 2500 m, 85 cm de neige totale dans le vallon du Chardonnet, et 71 cm à la Nivôse du Galibier.\n\nLimite de l'enneigement skiable :  on peut chausser vers 1300/1400 m, mais il faut monter vers 1600/1700 m pour pouvoir skier en ubacs, et vers 2100 m en adrets. \n\nÉtat de la neige de surface : neige fraiche en quantité, en ubacs reposant sur un fond dur ou des zones en vieille poudreuse enfouie, en adrets sur de la neige croûtée. ",
+    "risque_altitude_m": 2000,
+    "risque_bas": 2,
+    "risque_haut": 3,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -949,38 +949,28 @@
     "zone": "Alpes du Sud"
   },
   {
-    "date_enneigement": "2026-12-20",
-    "limite_nord_m": 1200,
-    "limite_sud_m": 1200,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 900,
+    "limite_sud_m": 900,
     "enneigement": [
       {
         "alti": 1000,
-        "N_cm": 0,
-        "S_cm": 0
-      },
-      {
-        "alti": 1500,
         "N_cm": 15,
         "S_cm": 10
       },
       {
-        "alti": 2000,
-        "N_cm": 70,
+        "alti": 1500,
+        "N_cm": 55,
         "S_cm": 40
+      },
+      {
+        "alti": 2000,
+        "N_cm": 110,
+        "S_cm": 80
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-17",
-        "min_cm": 0,
-        "max_cm": 0
-      },
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 1
-      },
       {
         "date": "2026-12-19",
         "min_cm": 2,
@@ -993,26 +983,36 @@
       },
       {
         "date": "2026-12-21",
-        "min_cm": 20,
-        "max_cm": 30
+        "min_cm": 25,
+        "max_cm": 35
       },
       {
         "date": "2026-12-22",
         "min_cm": 15,
-        "max_cm": 20
+        "max_cm": 25
+      },
+      {
+        "date": "2026-12-23",
+        "min_cm": 15,
+        "max_cm": 30
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 1
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement :  L'enneigement devient correct dès 1400/1500m et va nettement s'améliorer dans les prochains jours. Hautes crêtes et zones sommitales souvent dégarnies par le vent.\n\nDemain, lundi, de nouveaux cumuls de neige fraiche viennent améliorer cela dès 1300/1400m\nLimites skiables : Vers 1400/1500m, en baisse pour les prochains jours.\n\nQualité de la neige :  Couche de neige fraiche jusqu'à 20/30cm possible, souvent ventée vers les sommets. Formations de congères/plaques en altitude...",
+    "qualite_texte": "Qualification de l'enneigement :  L'enneigement s'améliore à basses altitudes notamment en prairies/pistes forestières (mais guère de sous-couche plus bas que 1300m et sous les sapins). Couvert plus irrégulier à l'abord des sommets entre congères et zones plus dégarnies...\nLimites skiables : Vers 1100/1300m (neige présente plus bas en Ouest Chartreuse )\n\nQualité de la neige :  Fraîche poudreuse dès 1300/1500m, épaisse dans les combes. Légère humidification si éclaircie.\nPuis plus ventée l'après-midi vers les crêtes et sommets...",
     "risque_altitude_m": null,
-    "risque_bas": 2,
+    "risque_bas": 3,
     "risque_haut": null,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
       "E": true,
-      "SE": false,
-      "S": false,
-      "SW": false,
+      "SE": true,
+      "S": true,
+      "SW": true,
       "W": true,
       "NW": true
     },
@@ -1022,7 +1022,7 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 1000,
     "limite_sud_m": 1100,
     "enneigement": [
@@ -1033,22 +1033,17 @@
       },
       {
         "alti": 2000,
-        "N_cm": 120,
+        "N_cm": 125,
         "S_cm": 80
       },
       {
         "alti": 2500,
-        "N_cm": 180,
-        "S_cm": 120
+        "N_cm": 185,
+        "S_cm": 125
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 5
-      },
       {
         "date": "2026-12-19",
         "min_cm": 5,
@@ -1072,13 +1067,18 @@
       {
         "date": "2026-12-23",
         "min_cm": 3,
-        "max_cm": 7
+        "max_cm": 4
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement :  L'enneigement s'améliore en moyenne montagne, notamment en prairies/pistes (guère de sous-couche plus bas que 1500/1700m. Enneigement plus irrégulier à l'abord des  croupes/sommets entre congères et zones plus dégarnies...\nLimites skiables : Vers 1300/1500m.\n\nQualité de la neige :  Fraîche poudreuse dès la moyenne montagne, un peu plus conséquente dans les combes. Puis neige parfois ventée l'après-midi vers les crêtes, cols et sommets... Attention vers les croupes rochers juste recouverts...",
-    "risque_altitude_m": 2000,
+    "qualite_texte": "Qualification de l'enneigement :  L'enneigement s'améliore en moyenne montagne notamment en prairies. (mais guère de sous-couche plus bas que 1400/1700m). Couvert plus irrégulier à l'abord des hautes crêtes entre congères/corniches parfois et zones plus dégarnies... \nLimites skiables : Vers 1300/1600m.\n\nQualité de la neige :  Fraîche poudreuse,  assez légère  dans les combes/couloirs. Si éclaircies légère humidification à basse altitude. En altitude, neige un peu travaillée le matin (notamment vers la Matheysine), puis davantage soufflée l'après-midi...",
+    "risque_altitude_m": null,
     "risque_bas": 2,
-    "risque_haut": 3,
+    "risque_haut": null,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -1095,7 +1095,7 @@
     "zone": "Alpes du Nord"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 1200,
     "limite_sud_m": 1200,
     "enneigement": [
@@ -1106,22 +1106,17 @@
       },
       {
         "alti": 2000,
-        "N_cm": 105,
-        "S_cm": 70
+        "N_cm": 100,
+        "S_cm": 65
       },
       {
         "alti": 2500,
-        "N_cm": 150,
-        "S_cm": 115
+        "N_cm": 145,
+        "S_cm": 110
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 5,
-        "max_cm": 10
-      },
       {
         "date": "2026-12-19",
         "min_cm": 5,
@@ -1144,14 +1139,19 @@
       },
       {
         "date": "2026-12-23",
-        "min_cm": 3,
-        "max_cm": 7
+        "min_cm": 0,
+        "max_cm": 1
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement : correct à excédentaire en haute altitude. \nDonnées observées : 222 cm à la Nivôse des Écrins à 2970 m, 130 cm de neige totale au Pré de Mme Carle à 1900 m.\n\nLimite de l'enneigement skiable : on peut chausser vers 1300/1400 m, mais il faut monter vers 1600/1700 m pour pouvoir skier en ubacs, et vers 2100 m en adrets. \n\nÉtat de la neige de surface :  neige fraiche en abondance, en ubacs reposant sur un fond dur ou des zones en vieille poudreuse enfouie, en adrets sur de la neige croûtée.",
-    "risque_altitude_m": null,
-    "risque_bas": 3,
-    "risque_haut": null,
+    "qualite_texte": "Qualification de l'enneigement : correct à excédentaire en haute altitude. \nDonnées observées : 217 cm à la Nivôse des Écrins à 2970 m, 123 cm de neige totale au Pré de Mme Carle à 1900 m.\n\nLimite de l'enneigement skiable : on peut chausser vers 1300/1400 m, mais il faut monter vers 1600/1700 m pour pouvoir skier en ubacs, et vers 2100 m en adrets. \n\nÉtat de la neige de surface :  neige fraiche en abondance, en ubacs reposant sur un fond dur ou des zones en vieille poudreuse enfouie, en adrets sur de la neige croûtée.",
+    "risque_altitude_m": 2000,
+    "risque_bas": 2,
+    "risque_haut": 3,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -1168,7 +1168,7 @@
     "zone": "Alpes du Sud"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 1200,
     "limite_sud_m": 1200,
     "enneigement": [
@@ -1179,22 +1179,17 @@
       },
       {
         "alti": 2000,
-        "N_cm": 50,
-        "S_cm": 30
+        "N_cm": 45,
+        "S_cm": 25
       },
       {
         "alti": 2500,
-        "N_cm": 85,
-        "S_cm": 50
+        "N_cm": 80,
+        "S_cm": 45
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 1,
-        "max_cm": 3
-      },
       {
         "date": "2026-12-19",
         "min_cm": 1,
@@ -1217,8 +1212,13 @@
       },
       {
         "date": "2026-12-23",
-        "min_cm": 1,
-        "max_cm": 5
+        "min_cm": 0,
+        "max_cm": 0
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
     "qualite_texte": "Qualification de l'enneigement : généralement déficitaire, notamment aux basses altitudes, et sur l'est du massif, mais en amélioration avec les chutes de neige. Il est un peu plus proche des normales à haute altitude vers le Briançonnais et le Guillestrois.\nDonnées observées : 84 cm de neige totale en versant nord du col Izoard à 2300 m, 57 cm dans le secteur de la Blanche au-dessus de St Véran à 2700 m, 26 cm à Ristolas, 33 cm à St Véran.\n\nLimite de l'enneigement skiable : au plus bas 1700/1800 m vers le Briançonnais, plutôt 2000 m sur l'est du massif, et rarement sous 2200/2400 m en adrets.\n\nÉtat de la neige de surface :  neige fraiche, en quantité en altitude, en ubacs reposant sur un fond dur ou des zones en vieille poudreuse enfouie, en adrets sur de la neige croûtée.",
@@ -1241,33 +1241,28 @@
     "zone": "Alpes du Sud"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 1400,
     "limite_sud_m": 1400,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 5,
-        "S_cm": 5
+        "N_cm": 10,
+        "S_cm": 10
       },
       {
         "alti": 2000,
-        "N_cm": 75,
-        "S_cm": 40
+        "N_cm": 80,
+        "S_cm": 45
       },
       {
         "alti": 2500,
-        "N_cm": 120,
-        "S_cm": 95
+        "N_cm": 115,
+        "S_cm": 90
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 3,
-        "max_cm": 5
-      },
       {
         "date": "2026-12-19",
         "min_cm": 3,
@@ -1292,12 +1287,17 @@
         "date": "2026-12-23",
         "min_cm": 10,
         "max_cm": 15
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement : déficitaire sous 2000/2200 m, un peu plus proche des normales au-dessus.\nDonnées observées :  vers 1900 m à Super Dévoluy 63 cm.\n\nLimite de l'enneigement skiable :  on peut chausser vers 1400/1500 m, mais il faut monter vers 1700/1800 m pour pouvoir skier en ubacs, et vers 2100 m en adrets. \n\nÉtat de la neige de surface :  neige fraiche, en quantité en altitude, en ubacs reposant sur un fond dur, rarement en vieille poudreuse enfouie, en adrets sur de la neige croûtée.",
-    "risque_altitude_m": null,
-    "risque_bas": 3,
-    "risque_haut": null,
+    "qualite_texte": "Qualification de l'enneigement : déficitaire sous 2000/2200 m, un peu plus proche des normales au-dessus.\nDonnées observées :  vers 1900 m à Super Dévoluy 71 cm.\n\nLimite de l'enneigement skiable :  on peut chausser vers 1400/1500 m, mais il faut monter vers 1700/1800 m pour pouvoir skier en ubacs, et vers 2100 m en adrets. \n\nÉtat de la neige de surface :  neige fraiche, en quantité en altitude, en ubacs reposant sur un fond dur, rarement en vieille poudreuse enfouie, en adrets sur de la neige croûtée.",
+    "risque_altitude_m": 2000,
+    "risque_bas": 2,
+    "risque_haut": 3,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -1314,7 +1314,7 @@
     "zone": "Alpes du Sud"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 1400,
     "limite_sud_m": 1400,
     "enneigement": [
@@ -1325,22 +1325,17 @@
       },
       {
         "alti": 2000,
-        "N_cm": 90,
-        "S_cm": 55
+        "N_cm": 85,
+        "S_cm": 50
       },
       {
         "alti": 2500,
-        "N_cm": 145,
-        "S_cm": 110
+        "N_cm": 140,
+        "S_cm": 105
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 3,
-        "max_cm": 5
-      },
       {
         "date": "2026-12-19",
         "min_cm": 5,
@@ -1363,14 +1358,19 @@
       },
       {
         "date": "2026-12-23",
-        "min_cm": 3,
-        "max_cm": 7
+        "min_cm": 2,
+        "max_cm": 5
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement : correct\nDonnées observées : 86 cm de neige totale à la nivôse d'Orcières à 2280 m, 123 cm au-dessus de Prapic à 2480 m. \n\nLimite de l'enneigement skiable : on peut chausser vers 1500/1600 m, mais il faut monter vers 1800/1900 m pour pouvoir skier en ubacs, et vers 2200 m en adrets. \n\nÉtat de la neige de surface : neige fraiche, en abondance en altitude, en ubacs reposant sur un fond dur ou des zones en vieille poudreuse enfouie, en adrets sur de la neige croûtée.",
-    "risque_altitude_m": null,
-    "risque_bas": 3,
-    "risque_haut": null,
+    "qualite_texte": "Qualification de l'enneigement : correct\nDonnées observées : 86 cm de neige totale à la nivôse d'Orcières à 2280 m, 121 cm au-dessus de Prapic à 2480 m. \n\nLimite de l'enneigement skiable : on peut chausser vers 1500/1600 m, mais il faut monter vers 1800/1900 m pour pouvoir skier en ubacs, et vers 2200 m en adrets. \n\nÉtat de la neige de surface : neige fraiche, en abondance en altitude, en ubacs reposant sur un fond dur ou des zones en vieille poudreuse enfouie, en adrets sur de la neige croûtée.",
+    "risque_altitude_m": 2000,
+    "risque_bas": 2,
+    "risque_haut": 3,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -1387,7 +1387,7 @@
     "zone": "Alpes du Sud"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 1400,
     "limite_sud_m": 1400,
     "enneigement": [
@@ -1398,22 +1398,17 @@
       },
       {
         "alti": 2000,
-        "N_cm": 60,
-        "S_cm": 35
+        "N_cm": 55,
+        "S_cm": 30
       },
       {
         "alti": 2500,
-        "N_cm": 110,
-        "S_cm": 75
+        "N_cm": 105,
+        "S_cm": 70
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 3,
-        "max_cm": 5
-      },
       {
         "date": "2026-12-19",
         "min_cm": 3,
@@ -1437,7 +1432,12 @@
       {
         "date": "2026-12-23",
         "min_cm": 1,
-        "max_cm": 5
+        "max_cm": 1
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
     "qualite_texte": "Qualification de l'enneigement : généralement déficitaire, notamment aux basses altitudes, mais en amélioration avec les chutes de neige.Il est un peu plus proche des normales à haute altitude.  \nDonnées observées : 51 cm de neige totale à la nivôse du Parpaillon à 2550 m.\n\nLimite de l'enneigement skiable : on peut chausser vers 1500/1600 m, mais il faut monter vers 1800/1900 m pour pouvoir skier en ubacs, et vers 2200 m en adrets. \n\nÉtat de la neige de surface :  neige fraiche, en quantité en altitude, en ubacs reposant sur un fond dur ou des zones en vieille poudreuse enfouie, en adrets sur de la neige croûtée.",
@@ -1460,33 +1460,28 @@
     "zone": "Alpes du Sud"
   },
   {
-    "date_enneigement": "2026-12-21",
-    "limite_nord_m": 1300,
-    "limite_sud_m": 1500,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 1400,
+    "limite_sud_m": 1700,
     "enneigement": [
       {
         "alti": 1500,
         "N_cm": 5,
-        "S_cm": 1
+        "S_cm": 0
       },
       {
         "alti": 2000,
-        "N_cm": 60,
+        "N_cm": 50,
         "S_cm": 20
       },
       {
         "alti": 2500,
-        "N_cm": 105,
-        "S_cm": 75
+        "N_cm": 90,
+        "S_cm": 60
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 5,
-        "max_cm": 10
-      },
       {
         "date": "2026-12-19",
         "min_cm": 10,
@@ -1505,25 +1500,30 @@
       {
         "date": "2026-12-22",
         "min_cm": 0,
-        "max_cm": 1
+        "max_cm": 2
       },
       {
         "date": "2026-12-23",
         "min_cm": 1,
         "max_cm": 5
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement : proche des normales à légèrement excédentaire en altitude pour une fin décembre.\nDonnées observées : 76 cm à la Nivôse de Restefond à 2550 m, 70 cm à Pra Loup à 2100 m, 56 cm au Sauze à 2000 m, 41cm au dessus de Larche à 2270 m.\n\nLimites de l'enneigement skiable : on peut chausser les skis vers 1500/1560 m en ubacs, plutôt 1800/1900 m en adrets, mais peu d'épaisseur jusque 1800 et 2200 m environ, respectivement.\n\nÉtat de la neige de surface : mardi matin, chute de neige très légère, un peu plus significative vers l'ouest et le sud du massif. Elle tombe sur un manteau neigeux encore constitué de neige meuble et plus facile à skier au-dessus de 2200 m environ, sauf près des crêtes où elle a été densifiée voire durcie par le vent. Neige plus lourde voire croûtée plus bas.",
-    "risque_altitude_m": 2200,
-    "risque_bas": 2,
-    "risque_haut": 3,
+    "qualite_texte": "Qualification de l'enneigement : proche des normales pour une fin décembre.\nDonnées observées : 76 cm à la Nivôse de Restefond à 2550 m, 71 cm à Pra Loup à 2100 m, 55 cm au Sauze à 2000 m, 38 cm au dessus de Larche à 2270 m.\n\nLimites de l'enneigement skiable : on peut chausser les skis à partir de 1500/1600 m en ubacs, plutôt 1700/1800 m en adrets, mais peu d'épaisseur jusque 1800 et 2200 m environ, respectivement.\n\nÉtat de la neige de surface : neige meuble, en plus grande quantité au-dessus de 2200 m environ, sauf près des crêtes où elle a été parfois durcie ou cartonnée par le vent. Sous 2200 m, présence d'une croûte à proximité de la surface en raison de la pluie samedi soir. Début d'humidification en adrets raides mercredi en journée.",
+    "risque_altitude_m": 2000,
+    "risque_bas": 1,
+    "risque_haut": 2,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
       "E": true,
-      "SE": false,
-      "S": false,
-      "SW": false,
+      "SE": true,
+      "S": true,
+      "SW": true,
       "W": true,
       "NW": true
     },
@@ -1533,33 +1533,28 @@
     "zone": "Alpes du Sud"
   },
   {
-    "date_enneigement": "2026-12-21",
-    "limite_nord_m": 1300,
-    "limite_sud_m": 1300,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 1400,
+    "limite_sud_m": 1700,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 15,
-        "S_cm": 5
+        "N_cm": 10,
+        "S_cm": 0
       },
       {
         "alti": 2000,
-        "N_cm": 75,
-        "S_cm": 40
+        "N_cm": 65,
+        "S_cm": 30
       },
       {
         "alti": 2500,
-        "N_cm": 115,
-        "S_cm": 85
+        "N_cm": 100,
+        "S_cm": 70
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 10,
-        "max_cm": 15
-      },
       {
         "date": "2026-12-19",
         "min_cm": 15,
@@ -1578,18 +1573,23 @@
       {
         "date": "2026-12-22",
         "min_cm": 0,
-        "max_cm": 1
+        "max_cm": 3
       },
       {
         "date": "2026-12-23",
-        "min_cm": 2,
-        "max_cm": 7
+        "min_cm": 0,
+        "max_cm": 5
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement : proche des normales à légèrement excédentaire en altitude pour une fin décembre.\nDonnées observées : vers 2000 m en fond de vallon, 78 cm dans le Haut-Verdon, 66 cm dans le Haut-Var. 55 cm vers la Foux d'Allos comme à Auron à 1900 m et 19 cm à Valberg à 1780 m.\n\nLimites de l'enneigement skiable : on peut chausser les skis vers 1400/1500 m en ubacs, plutôt 1600/1700 m en adrets, mais peu d'épaisseur jusque 1800 et 2100 m environ, respectivement.\n\nÉtat de la neige de surface : mardi matin, chute de neige très légère, un peu plus significative en Haut Verdon. Elle tombe sur un manteau neigeux encore constitué de neige meuble et plus facile à skier au-dessus de 2200 m environ, sauf près des crêtes où elle a été densifiée voire durcie par le vent. Neige plus lourde voire croûtée plus bas.",
-    "risque_altitude_m": 2200,
-    "risque_bas": 2,
-    "risque_haut": 3,
+    "qualite_texte": "Qualification de l'enneigement : proche des normales pour une fin décembre.\nDonnées observées : vers 2000 m en fond de vallon, 76 cm dans le Haut-Verdon, 63 cm dans le Haut-Var, 56cm vers la Foux d'Allos à 1900 m, 53 cm à Auroncomme à Auron à 1900 m et 19 cm à Valberg à 1780 m.\n\nLimites de l'enneigement skiable : on peut chausser les skis à partir de 1500/1600 m en ubacs, plutôt 1700/1800 m en adrets, mais peu d'épaisseur jusque 1800 et 2100 m environ, respectivement.\n\nÉtat de la neige de surface : neige meuble, en plus grande quantité au-dessus de 2200 m environ, sauf près des crêtes où elle a été parfois durcie ou cartonnée par le vent. Sous 2200 m, présence d'une croûte à proximité de la surface en raison de la pluie samedi soir. Début d'humidification en adrets raides mercredi en journée.",
+    "risque_altitude_m": 2000,
+    "risque_bas": 1,
+    "risque_haut": 2,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -1606,33 +1606,28 @@
     "zone": "Alpes du Sud"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 1500,
-    "limite_sud_m": 1500,
+    "limite_sud_m": 1800,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 10,
-        "S_cm": 1
+        "N_cm": 5,
+        "S_cm": 0
       },
       {
         "alti": 2000,
-        "N_cm": 50,
-        "S_cm": 25
+        "N_cm": 40,
+        "S_cm": 20
       },
       {
         "alti": 2500,
-        "N_cm": 125,
-        "S_cm": 85
+        "N_cm": 90,
+        "S_cm": 55
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 10,
-        "max_cm": 20
-      },
       {
         "date": "2026-12-19",
         "min_cm": 10,
@@ -1655,14 +1650,19 @@
       },
       {
         "date": "2026-12-23",
-        "min_cm": 1,
-        "max_cm": 5
+        "min_cm": 0,
+        "max_cm": 2
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement : proche des normales à légèrement excédentaire en altitude pour une fin décembre.\nDonnées observées : 47 cm à Isola 2000, 51 cm à la nivôse de Millefonts à 2430 m.\n\nLimites de l'enneigement skiable : on peut chausser les skis vers 1500/1600 m en ubacs, plutôt 1800/1900 m en adrets, mais peu d'épaisseur jusque 1900 et 2200 m environ, respectivement.\n\nÉtat de la neige de surface : mardi matin, chute de neige très légère en Haute Tinée, négligeable ailleurs Elle tombe sur un manteau neigeux encore constitué de neige meuble et plus facile à skier au-dessus de 2200/2400 m environ, sauf près des crêtes où elle a été densifiée voire durcie par le vent. Neige plus lourde voire croûtée plus bas.",
-    "risque_altitude_m": 2400,
-    "risque_bas": 2,
-    "risque_haut": 3,
+    "qualite_texte": "Qualification de l'enneigement : proche des normales pour une fin décembre.\nDonnées observées : 45 cm à Isola 2000 à 1900 m, 50 cm à la nivôse de Millefonts à 2430 m.\n\nLimites de l'enneigement skiable : on peut chausser les skis à partir de 1500/1600 m en ubacs, plutôt 1800 m en adrets, mais peu d'épaisseur jusque 1800 et 2200 m environ, respectivement.\n\nÉtat de la neige de surface : neige souvent durcie par le vent au-dessus de 2200/2400 m environ, plus rarement meuble mais dense. En dessous, manteau neigeux fortement humidifié par la pluie de samedi soir, puis regelé. Début d'humidification en adrets raides mercredi en journée.",
+    "risque_altitude_m": 2200,
+    "risque_bas": 1,
+    "risque_haut": 2,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -1679,7 +1679,7 @@
     "zone": "Alpes du Sud"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 1300,
     "limite_sud_m": 1400,
     "enneigement": [
@@ -1695,17 +1695,12 @@
       },
       {
         "alti": 2000,
-        "N_cm": 35,
-        "S_cm": 20
+        "N_cm": 40,
+        "S_cm": 25
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 1,
-        "max_cm": 5
-      },
       {
         "date": "2026-12-19",
         "min_cm": 10,
@@ -1724,15 +1719,20 @@
       {
         "date": "2026-12-22",
         "min_cm": 1,
-        "max_cm": 5
+        "max_cm": 3
       },
       {
         "date": "2026-12-23",
-        "min_cm": 2,
-        "max_cm": 5
+        "min_cm": 1,
+        "max_cm": 2
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement : enneigement encore déficitaire à toutes les altitudes malgré le retour de la neige. Elle est apparue vers 1400m mais n'est exploitable que vers 1900m en versant nord, plutôt 2000m en versant sud.\nLimites de l'enneigement skiable : malgré les dernières chutes, la pratique du ski reste délicate et se limite en altitude aux couloirs ombragés et abrités du vent d'ouest. Ailleurs les cailloux et la végétation sont encore peu enfouis.\nÉtat de la neige de surface : des croûtes épaisses se sont formées avec des surfaces dures et glacées généralisées.\nA haute altitude l'épaisseur de la neige récente est très hétérogène. Les crêtes au vent sont peu fournies voire dégarnies alors qu'on trouvera de belles accumulations sous le vent avec de la neige légère et froide.\n",
+    "qualite_texte": "Qualification de l'enneigement : enneigement encore déficitaire à toutes les altitudes malgré le retour de la neige. Elle est apparue vers 1400 m mais n'est exploitable que vers 1900 m en versant nord, plutôt 2000m en versant sud.\nLimites de l'enneigement skiable : malgré les dernières chutes, la pratique du ski reste délicate et se limite en altitude aux couloirs ombragés et abrités du vent d'ouest. Ailleurs les cailloux et la végétation sont encore peu enfouis.\nÉtat de la neige de surface : des croûtes épaisses se sont formées avec des surfaces dures et glacées généralisées.\nÀ haute altitude, l'épaisseur de la neige récente est très hétérogène. Les crêtes au vent sont peu fournies voire dégarnies alors qu'on trouvera de belles accumulations sous le vent avec de la neige légère et froide.\n",
     "risque_altitude_m": 2300,
     "risque_bas": 1,
     "risque_haut": 3,
@@ -1752,7 +1752,7 @@
     "zone": "Corse"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 1300,
     "limite_sud_m": 1400,
     "enneigement": [
@@ -1768,17 +1768,12 @@
       },
       {
         "alti": 2000,
-        "N_cm": 30,
-        "S_cm": 20
+        "N_cm": 33,
+        "S_cm": 22
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 1,
-        "max_cm": 5
-      },
       {
         "date": "2026-12-19",
         "min_cm": 10,
@@ -1797,15 +1792,20 @@
       {
         "date": "2026-12-22",
         "min_cm": 1,
-        "max_cm": 5
+        "max_cm": 3
       },
       {
         "date": "2026-12-23",
-        "min_cm": 2,
-        "max_cm": 5
+        "min_cm": 1,
+        "max_cm": 2
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Qualification de l'enneigement : enneigement encore déficitaire à toutes les altitudes malgré le retour de la neige. Elle est apparue vers 1400m mais n'est exploitable que vers 1900m en versant nord, plutôt 2000m en versant sud.\nLimites de l'enneigement skiable : malgré les dernières chutes, la pratique du ski reste délicate. Les cailloux et la végétation sont encore peu enfouis.\nÉtat de la neige de surface : à haute altitude l'épaisseur de la neige récente est très hétérogène. Les crêtes au vent sont peu fournies voire dégarnies alors qu'on trouvera de belles accumulations sous le vent avec de la neige légère et froide.",
+    "qualite_texte": "Qualification de l'enneigement : enneigement encore déficitaire à toutes les altitudes malgré le retour de la neige. Elle est apparue vers 1400 m mais n'est exploitable que vers 1900 m en versant nord, plutôt 2000m en versant sud.\nLimites de l'enneigement skiable : malgré les dernières chutes, la pratique du ski reste délicate et se limite en altitude aux couloirs ombragés et abrités du vent d'ouest. Les cailloux et la végétation sont encore peu enfouis.\nÉtat de la neige de surface : à haute altitude l'épaisseur de la neige récente est très hétérogène. Les crêtes au vent sont peu fournies voire dégarnies alors qu'on trouvera de belles accumulations sous le vent avec de la neige légère et froide.",
     "risque_altitude_m": null,
     "risque_bas": 1,
     "risque_haut": null,
@@ -1825,33 +1825,28 @@
     "zone": "Corse"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 900,
     "limite_sud_m": 900,
     "enneigement": [
       {
         "alti": 1000,
-        "N_cm": 5,
-        "S_cm": 5
+        "N_cm": 20,
+        "S_cm": 20
       },
       {
         "alti": 1500,
-        "N_cm": 35,
-        "S_cm": 35
+        "N_cm": 60,
+        "S_cm": 60
       },
       {
         "alti": 2000,
-        "N_cm": 60,
-        "S_cm": 50
+        "N_cm": 90,
+        "S_cm": 85
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 3
-      },
       {
         "date": "2026-12-19",
         "min_cm": 0,
@@ -1869,16 +1864,21 @@
       },
       {
         "date": "2026-12-22",
-        "min_cm": 10,
-        "max_cm": 20
+        "min_cm": 15,
+        "max_cm": 25
       },
       {
         "date": "2026-12-23",
         "min_cm": 25,
-        "max_cm": 35
+        "max_cm": 30
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : devenant normal pour la saison grâce aux récentes chutes de neige\n\nLimites d'enneigement skiables : premières traces de neige dès 1000m, épaisseur confortable à partir de 1200/1300m où l'on peut chausser skis et raquettes, sur une sous-couche humidifiée et portante.\n\nQualité de la neige : bonne épaisseur de neige récente, travaillée par le vent en versants ouest à nord, plus meuble dans les autres versants, qui s'épaissit encore au cours de cette journée de mardi.",
+    "qualite_texte": "Enneigement : bon enneigement grâce aux récentes chutes de neige\n\nLimites d'enneigement skiables : premières traces de neige dès 800/900m, on peut chausser skis et raquettes dès 1100m, épaisseur confortable à partir de 1200/1300m avec une sous-couche maintenant constituée.\n\nQualité de la neige : bonne épaisseur de neige récente plus ou moins travaillée par le vent, compactée dans un large secteur nord, restant sèche à l'ombre, plus meuble dans les autres versants, s'humidifiant et s'alourdissant au soleil durant la journée.",
     "risque_altitude_m": null,
     "risque_bas": 3,
     "risque_haut": null,
@@ -1889,8 +1889,8 @@
       "SE": true,
       "S": true,
       "SW": true,
-      "W": false,
-      "NW": false
+      "W": true,
+      "NW": true
     },
     "id": 64,
     "massif": "Pays Basque",
@@ -1898,33 +1898,28 @@
     "zone": "Pyrénées"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 900,
     "limite_sud_m": 900,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 35,
-        "S_cm": 35
+        "N_cm": 60,
+        "S_cm": 60
       },
       {
         "alti": 2000,
-        "N_cm": 65,
-        "S_cm": 50
+        "N_cm": 90,
+        "S_cm": 85
       },
       {
         "alti": 2500,
-        "N_cm": 85,
-        "S_cm": 60
+        "N_cm": 100,
+        "S_cm": 90
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 5
-      },
       {
         "date": "2026-12-19",
         "min_cm": 1,
@@ -1948,13 +1943,18 @@
       {
         "date": "2026-12-23",
         "min_cm": 25,
-        "max_cm": 35
+        "max_cm": 30
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : devenant normal grâce à la poursuite des chutes de neige jusqu'à basse altitude, la montagne ayant retrouvé un aspect hivernal.\n\nLimites d'enneigement skiables : premières traces de neige dès 1000/1100m, épaisseur confortable à partir de 1200/1300m où l'on peut chausser skis et raquettes, avec une sous-couche humide sous 2000m.\n\nQualité de la neige : bonne épaisseur de neige récente, travaillée par le vent en versants ouest à nord, plus meuble dans les autres versants, qui s'épaissit encore au cours de cette journée de mardi.",
-    "risque_altitude_m": 2000,
-    "risque_bas": 3,
-    "risque_haut": 4,
+    "qualite_texte": "Enneigement : bon enneigement grâce aux récentes chutes de neige\n\nLimites d'enneigement skiables : premières traces de neige dès 800/900m, on peut chausser skis et raquettes dès 1100m, épaisseur confortable à partir de 1200/1300m avec une sous-couche maintenant constituée.\n\nQualité de la neige : bonne épaisseur de neige récente plus ou moins travaillée par le vent, compactée dans un large secteur nord, restant sèche à l'ombre, plus meuble dans les autres versants, s'humidifiant et s'alourdissant au soleil durant la journée.",
+    "risque_altitude_m": null,
+    "risque_bas": 4,
+    "risque_haut": null,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -1971,33 +1971,28 @@
     "zone": "Pyrénées"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 900,
     "limite_sud_m": 900,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 35,
-        "S_cm": 35
+        "N_cm": 60,
+        "S_cm": 60
       },
       {
         "alti": 2000,
-        "N_cm": 60,
-        "S_cm": 50
+        "N_cm": 90,
+        "S_cm": 85
       },
       {
         "alti": 2500,
-        "N_cm": 85,
-        "S_cm": 60
+        "N_cm": 100,
+        "S_cm": 90
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 7
-      },
       {
         "date": "2026-12-19",
         "min_cm": 2,
@@ -2020,14 +2015,19 @@
       },
       {
         "date": "2026-12-23",
-        "min_cm": 25,
-        "max_cm": 35
+        "min_cm": 20,
+        "max_cm": 30
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : devenant normal grâce à la poursuite des chutes de neige jusqu'à basse altitude, la montagne ayant retrouvé un aspect hivernal.\n\nLimites d'enneigement skiables : premières traces de neige dès 1000/1100m, épaisseur confortable à partir de 1200/1300m où l'on peut chausser skis et raquettes, avec une sous-couche humide sous 2000m.\n\nQualité de la neige : bonne épaisseur de neige récente, travaillée par le vent en versants ouest à nord, plus meuble dans les autres versants, qui s'épaissit encore au cours de cette journée de mardi.",
-    "risque_altitude_m": 2000,
-    "risque_bas": 3,
-    "risque_haut": 4,
+    "qualite_texte": "Enneigement : bon enneigement grâce aux récentes chutes de neige\n\nLimites d'enneigement skiables : premières traces de neige dès 800/900m, on peut chausser skis et raquettes dès 1100m, épaisseur confortable à partir de 1200/1300m avec une sous-couche maintenant constituée.\n\nQualité de la neige : bonne épaisseur de neige récente plus ou moins travaillée par le vent, compactée dans un large secteur nord, restant sèche à l'ombre, plus meuble dans les autres versants, s'humidifiant et s'alourdissant au soleil durant la journée.",
+    "risque_altitude_m": null,
+    "risque_bas": 4,
+    "risque_haut": null,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -2044,33 +2044,28 @@
     "zone": "Pyrénées"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 900,
     "limite_sud_m": 900,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 35,
-        "S_cm": 35
+        "N_cm": 50,
+        "S_cm": 50
       },
       {
         "alti": 2000,
-        "N_cm": 55,
-        "S_cm": 45
+        "N_cm": 85,
+        "S_cm": 80
       },
       {
         "alti": 2500,
-        "N_cm": 80,
-        "S_cm": 55
+        "N_cm": 95,
+        "S_cm": 80
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 7
-      },
       {
         "date": "2026-12-19",
         "min_cm": 0,
@@ -2093,14 +2088,19 @@
       },
       {
         "date": "2026-12-23",
-        "min_cm": 20,
-        "max_cm": 30
+        "min_cm": 10,
+        "max_cm": 20
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : devenant normal grâce à la poursuite des chutes de neige jusqu'à basse altitude, la montagne ayant retrouvé un aspect hivernal.\n\nLimites d'enneigement skiables : premières traces de neige dès 1000/1100m, épaisseur confortable à partir de 1200/1300m où l'on peut chausser skis et raquettes, avec une sous-couche humide sous 1900m.\n\nQualité de la neige : bonne épaisseur de neige récente, travaillée par le vent en versants ouest à nord, plus meuble dans les autres versants, qui s'épaissit encore au cours de cette journée de mardi.",
-    "risque_altitude_m": 1900,
-    "risque_bas": 3,
-    "risque_haut": 4,
+    "qualite_texte": "Enneigement : bon enneigement grâce aux récentes chutes de neige\n\nLimites d'enneigement skiables : premières traces de neige dès 800/900m, on peut chausser skis et raquettes dès 1100m, épaisseur confortable à partir de 1200/1300m avec une sous-couche maintenant constituée.\n\nQualité de la neige : bonne épaisseur de neige récente plus ou moins travaillée par le vent, compactée dans un large secteur nord, restant sèche à l'ombre, plus meuble dans les autres versants, s'humidifiant et s'alourdissant au soleil durant la journée.",
+    "risque_altitude_m": null,
+    "risque_bas": 4,
+    "risque_haut": null,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -2117,33 +2117,28 @@
     "zone": "Pyrénées"
   },
   {
-    "date_enneigement": "2026-12-21",
+    "date_enneigement": "2026-12-22",
     "limite_nord_m": 900,
     "limite_sud_m": 900,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 30,
-        "S_cm": 30
-      },
-      {
-        "alti": 2000,
-        "N_cm": 50,
+        "N_cm": 45,
         "S_cm": 45
       },
       {
+        "alti": 2000,
+        "N_cm": 80,
+        "S_cm": 75
+      },
+      {
         "alti": 2500,
-        "N_cm": 75,
-        "S_cm": 55
+        "N_cm": 90,
+        "S_cm": 80
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 5
-      },
       {
         "date": "2026-12-19",
         "min_cm": 0,
@@ -2161,19 +2156,24 @@
       },
       {
         "date": "2026-12-22",
-        "min_cm": 5,
-        "max_cm": 10
+        "min_cm": 10,
+        "max_cm": 20
       },
       {
         "date": "2026-12-23",
-        "min_cm": 20,
-        "max_cm": 30
+        "min_cm": 15,
+        "max_cm": 20
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement : devenant normal grâce à la poursuite des chutes de neige jusqu'à basse altitude, la montagne ayant retrouvé un aspect hivernal.\n\nLimites d'enneigement skiables : premières traces de neige dès 1000/1100m, épaisseur confortable à partir de 1200/1300m où l'on peut chausser skis et raquettes, avec une sous-couche humide sous 1900m.\n\nQualité de la neige : bonne épaisseur de neige récente, travaillée par le vent en versants ouest à nord, plus meuble dans les autres versants, qui s'épaissit encore au cours de cette journée de mardi.",
-    "risque_altitude_m": 1900,
-    "risque_bas": 3,
-    "risque_haut": 4,
+    "qualite_texte": "Enneigement : bon enneigement grâce aux récentes chutes de neige\n\nLimites d'enneigement skiables : premières traces de neige dès 800/900m, on peut chausser skis et raquettes dès 1100m, épaisseur confortable à partir de 1200/1300m avec une sous-couche maintenant constituée.\n\nQualité de la neige : bonne épaisseur de neige récente plus ou moins travaillée par le vent, compactée dans un large secteur nord, restant sèche à l'ombre, plus meuble dans les autres versants, s'humidifiant et s'alourdissant au soleil durant la journée.",
+    "risque_altitude_m": null,
+    "risque_bas": 4,
+    "risque_haut": null,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -2190,33 +2190,28 @@
     "zone": "Pyrénées"
   },
   {
-    "date_enneigement": "2026-12-21",
-    "limite_nord_m": 1200,
-    "limite_sud_m": 1200,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 1100,
+    "limite_sud_m": 1100,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 35,
-        "S_cm": 35
+        "N_cm": 45,
+        "S_cm": 45
       },
       {
         "alti": 2000,
-        "N_cm": 50,
-        "S_cm": 40
+        "N_cm": 65,
+        "S_cm": 55
       },
       {
         "alti": 2500,
-        "N_cm": 70,
-        "S_cm": 50
+        "N_cm": 85,
+        "S_cm": 65
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 2
-      },
       {
         "date": "2026-12-19",
         "min_cm": 0,
@@ -2239,14 +2234,19 @@
       },
       {
         "date": "2026-12-23",
-        "min_cm": 25,
-        "max_cm": 40
+        "min_cm": 15,
+        "max_cm": 25
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement :\nL'enneigement augmente tout au long de la journée avec une limite skiable dès 1200 à 1300m le matin sur sol herbeux puis 1000m en fin de journée. Des cumuls supérieurs à 50cm sont présents en toute orientation dès 1800m avec de fortes variation à haute altitude en raison du vent soutenu de nord-ouest. Des congères ainsi que des corniches importantes sont en formation toute la journée.  \n\nQualité de la neige :\nMardi matin, on trouve une neige assez humide en surface en dessous de 1600m rapidement recouverte en journée par une nouvelle couche de neige s'épaississant au fil des heures. au dessus de 2000m, la neige est rapidement travaillée par le vent, ne restant poudreuse souvent que dans les combes bien abritées. ",
-    "risque_altitude_m": 1800,
-    "risque_bas": 2,
-    "risque_haut": 3,
+    "qualite_texte": "Enneigement :\nL'enneigement débute dès 800 à 1000m mercredi matin avec  une limite skiable dès 1100 le matin sur sol herbeux. Des cumuls supérieurs à 50cm sont présents en toute orientation dès 1800m avec de fortes variation à haute altitude en raison du vent soutenu de nord-ouest. Des congères ainsi que des corniches importantes sont en formation toute la journée.  \n\nQualité de la neige :\nMercredi matin, on trouve une neige rapidement froide et légère en surface dès 1300m. Elle est travaillée par le vent en prenant de l'altitude, ne restant poudreuse souvent que dans les combes bien abritées au dessus de 2000m d'altitude. A noter la formation probable de grosses corniches souvent fragiles près des crêtes et sommets.",
+    "risque_altitude_m": 2000,
+    "risque_bas": 3,
+    "risque_haut": 4,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -2263,33 +2263,28 @@
     "zone": "Pyrénées"
   },
   {
-    "date_enneigement": "2026-12-21",
-    "limite_nord_m": 1300,
-    "limite_sud_m": 1300,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 1100,
+    "limite_sud_m": 1100,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 30,
-        "S_cm": 30
-      },
-      {
-        "alti": 2000,
-        "N_cm": 50,
+        "N_cm": 40,
         "S_cm": 40
       },
       {
+        "alti": 2000,
+        "N_cm": 65,
+        "S_cm": 55
+      },
+      {
         "alti": 2500,
-        "N_cm": 70,
-        "S_cm": 50
+        "N_cm": 85,
+        "S_cm": 65
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 2
-      },
       {
         "date": "2026-12-19",
         "min_cm": 0,
@@ -2312,14 +2307,19 @@
       },
       {
         "date": "2026-12-23",
-        "min_cm": 20,
-        "max_cm": 30
+        "min_cm": 15,
+        "max_cm": 20
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement :\nL'enneigement augmente tout au long de la journée avec une limite skiable dès 1200 à 1300m le matin sur sol herbeux puis 1000m en fin de journée. Des cumuls supérieurs à 50cm sont présents en toute orientation dès 1800m avec de fortes variation à haute altitude en raison du vent soutenu de nord-ouest. Des congères ainsi que des corniches importantes sont en formation toute la journée.  \n\nQualité de la neige :\nMardi matin, on trouve une neige assez humide en surface en dessous de 1600m rapidement recouverte en journée par une nouvelle couche de neige s'épaississant au fil des heures. au dessus de 2000m, la neige est rapidement travaillée par le vent, ne restant poudreuse souvent que dans les combes bien abritées. ",
-    "risque_altitude_m": 1800,
-    "risque_bas": 2,
-    "risque_haut": 3,
+    "qualite_texte": "Enneigement :\nL'enneigement débute dès 800 à 1000m mercredi matin avec  une limite skiable dès 1100 le matin sur sol herbeux. Des cumuls supérieurs à 50cm sont présents en toute orientation dès 1800m avec de fortes variation à haute altitude en raison du vent soutenu de nord-ouest. Des congères ainsi que des corniches importantes sont en formation toute la journée.  \n\nQualité de la neige :\nMercredi matin, on trouve une neige rapidement froide et légère en surface dès 1300m. Elle est travaillée par le vent en prenant de l'altitude, ne restant poudreuse souvent que dans les combes bien abritées au dessus de 2000m d'altitude. A noter la formation probable de grosses corniches souvent fragiles près des crêtes et sommets.",
+    "risque_altitude_m": 2000,
+    "risque_bas": 3,
+    "risque_haut": 4,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -2336,33 +2336,28 @@
     "zone": "Pyrénées"
   },
   {
-    "date_enneigement": "2026-12-21",
-    "limite_nord_m": 1300,
-    "limite_sud_m": 1300,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 1000,
+    "limite_sud_m": 1000,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 35,
-        "S_cm": 35
+        "N_cm": 45,
+        "S_cm": 45
       },
       {
         "alti": 2000,
-        "N_cm": 50,
-        "S_cm": 40
+        "N_cm": 60,
+        "S_cm": 50
       },
       {
         "alti": 2500,
-        "N_cm": 65,
-        "S_cm": 50
+        "N_cm": 80,
+        "S_cm": 65
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 0,
-        "max_cm": 2
-      },
       {
         "date": "2026-12-19",
         "min_cm": 0,
@@ -2385,14 +2380,19 @@
       },
       {
         "date": "2026-12-23",
-        "min_cm": 25,
-        "max_cm": 40
+        "min_cm": 10,
+        "max_cm": 20
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement :\nL'enneigement augmente tout au long de la journée avec une limite skiable dès 1200 à 1300m le matin sur sol herbeux puis 1000m en fin de journée. Des cumuls supérieurs à 50cm sont présents en toute orientation dès 1800m avec de fortes variations à haute altitude en raison du vent soutenu de nord-ouest. Des congères ainsi que des corniches importantes sont en formation toute la journée. \nA noter que l'enneigement est un peu plus faible vers les Besines alors que le Tarbesou est mieux enneigé. \n\nQualité de la neige :\nMardi matin, on trouve une neige assez humide en surface en dessous de 1600m rapidement recouverte en journée par une nouvelle couche de neige s'épaississant au fil des heures. au dessus de 2000m, la neige est rapidement travaillée par le vent, ne restant poudreuse souvent que dans les combes bien abritées. ",
-    "risque_altitude_m": 1800,
-    "risque_bas": 2,
-    "risque_haut": 3,
+    "qualite_texte": "Enneigement :\nL'enneigement débute dès 800 à 1000m mercredi matin avec  une limite skiable dès 1100m le matin sur sol herbeux. Des cumuls supérieurs à 50cm sont présents en toute orientation dès 1800m avec de fortes variation à haute altitude en raison du vent soutenu de nord-ouest. Des congères ainsi que des corniches importantes sont en formation toute la journée.  \n\nQualité de la neige :\nMercredi matin, on trouve une neige rapidement froide et légère en surface dès 1300m. Elle est travaillée par le vent en prenant de l'altitude, ne restant poudreuse souvent que dans les combes bien abritées au dessus de 2000m d'altitude. A noter la formation probable de grosses corniches souvent fragiles près des crêtes et sommets.",
+    "risque_altitude_m": 2000,
+    "risque_bas": 3,
+    "risque_haut": 4,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -2409,33 +2409,28 @@
     "zone": "Pyrénées"
   },
   {
-    "date_enneigement": "2026-12-21",
-    "limite_nord_m": 1500,
-    "limite_sud_m": 1500,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 1400,
+    "limite_sud_m": 1400,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 20,
-        "S_cm": 20
-      },
-      {
-        "alti": 2000,
-        "N_cm": 40,
+        "N_cm": 25,
         "S_cm": 25
       },
       {
-        "alti": 2500,
+        "alti": 2000,
         "N_cm": 45,
         "S_cm": 30
+      },
+      {
+        "alti": 2500,
+        "N_cm": 50,
+        "S_cm": 35
       }
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 1,
-        "max_cm": 3
-      },
       {
         "date": "2026-12-19",
         "min_cm": 0,
@@ -2458,14 +2453,19 @@
       },
       {
         "date": "2026-12-23",
-        "min_cm": 10,
-        "max_cm": 25
+        "min_cm": 3,
+        "max_cm": 10
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement :\nL'enneigement augmente tout au long de la journée avec une limite skiable dès 1300 à 1500m le matin sur sol herbeux puis 1200m en fin de journée. Des cumuls supérieurs à 50cm sont présents en toute orientation dès 1800m avec de fortes variation à haute altitude en raison du vent soutenu de nord-ouest. Des congères ainsi que des corniches importantes sont en formation toute la journée.  \nL'enneigement est moindre sur Puymorens ou les chutes de neige ont été nettement plus faibles et éparses.\n\nQualité de la neige :\nMardi matin, on trouve une neige assez humide en surface en dessous de 1600m rapidement recouverte en journée par une nouvelle couche de neige s'épaississant au fil des heures. au dessus de 2000m, la neige est rapidement travaillée par le vent, ne restant poudreuse souvent que dans les combes bien abritées. ",
+    "qualite_texte": "Enneigement :\nL'enneigement débute dès les plateaux mercredi matin avec  une limite skiable dès 1400m le matin sur sol herbeux. Des cumuls supérieurs à 40cm sont présents en toute orientation dès 1800m avec de fortes variation à haute altitude en raison du vent soutenu de nord-ouest. Des congères ainsi que des corniches importantes sont en formation toute la journée.  \n\nQualité de la neige :\nMercredi matin, on trouve une neige rapidement froide et légère en surface dès 1300m. Elle est travaillée par le vent en prenant de l'altitude, ne restant poudreuse souvent que dans les combes bien abritées au dessus de 2000m d'altitude. A noter la formation probable de grosses corniches souvent fragiles près des crêtes et sommets.",
     "risque_altitude_m": 2200,
     "risque_bas": 2,
-    "risque_haut": 3,
+    "risque_haut": 4,
     "pentes_dangereuses": {
       "N": true,
       "NE": true,
@@ -2482,14 +2482,14 @@
     "zone": "Pyrénées"
   },
   {
-    "date_enneigement": "2026-12-21",
-    "limite_nord_m": 1700,
-    "limite_sud_m": 1700,
+    "date_enneigement": "2026-12-22",
+    "limite_nord_m": 1400,
+    "limite_sud_m": 1400,
     "enneigement": [
       {
         "alti": 1500,
-        "N_cm": 0,
-        "S_cm": 0
+        "N_cm": 2,
+        "S_cm": 2
       },
       {
         "alti": 2000,
@@ -2504,11 +2504,6 @@
     ],
     "alti_mesure_fraiche": 1800,
     "neige_fraiche": [
-      {
-        "date": "2026-12-18",
-        "min_cm": 5,
-        "max_cm": 10
-      },
       {
         "date": "2026-12-19",
         "min_cm": 0,
@@ -2531,11 +2526,16 @@
       },
       {
         "date": "2026-12-23",
-        "min_cm": 2,
-        "max_cm": 10
+        "min_cm": 0,
+        "max_cm": 2
+      },
+      {
+        "date": "2026-12-24",
+        "min_cm": 0,
+        "max_cm": 0
       }
     ],
-    "qualite_texte": "Enneigement :\nL'enneigement est pour le moment bien maigre avec un seul épisode neigeux significatif depuis le début de la saison. L'enneigement est bien visible dès 1700/1800m en forêt et dans les pentes ombragées, mais reste maigre dans toutes les pentes voyant le soleil parfois jusqu'aux plus hauts sommets.\n\nQualité de la neige :\nMardi matin, on retrouve un nouveau petit saupoudrage de neige sans cumuls très importants. De nouvelles petites chutes de neige sont attendues, sans grande conséquence ",
+    "qualite_texte": "Enneigement :\nL'enneigement est pour le moment bien maigre avec un seul épisode neigeux significatif depuis le début de la saison. Avec un simple saupoudrage durant la journée de mardi, l'enneigement reste souvent bien maigre dans toutes les pentes parfois jusqu'aux plus hauts sommets.\n\nQualité de la neige :\nMercredi matin, on retrouve un peu de neige sans cumuls très importants dès les plus basses altitudes. Quelques combes auront pu se combler d'une neige récente mais les cailloux ne sont pas loin... ",
     "risque_altitude_m": null,
     "risque_bas": 2,
     "risque_haut": null,
@@ -2543,7 +2543,7 @@
       "N": true,
       "NE": true,
       "E": true,
-      "SE": false,
+      "SE": true,
       "S": false,
       "SW": false,
       "W": false,
